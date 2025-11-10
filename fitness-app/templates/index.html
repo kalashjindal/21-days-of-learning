@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+
+{% block title %}Fitness App - Get Your Personalized Workout{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>💪 Fitness App</h1>
+    <p class="subtitle">Get personalized exercise recommendations based on your profile</p>
+    
+    <form action="{{ url_for('register') }}" method="POST">
+        <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+        </div>
+        
+        <div class="form-group">
+            <label for="age">Age *</label>
+            <input type="number" id="age" name="age" required min="10" max="100" placeholder="Enter your age">
+        </div>
+        
+        <div class="form-group">
+            <label>Gender *</label>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="female" name="gender" value="Female" required>
+                    <label for="female">Female</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="other" name="gender" value="Other" required>
+                    <label for="other">Other</label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="weight">Weight (kg) *</label>
+            <input type="number" id="weight" name="weight" required min="30" max="300" step="0.1" placeholder="Enter your weight in kg">
+        </div>
+        
+        <div class="form-group">
+            <label for="height">Height (cm) *</label>
+            <input type="number" id="height" name="height" required min="100" max="250" placeholder="Enter your height in cm">
+        </div>
+        
+        <div class="form-group">
+            <label for="fitness_level">Fitness Level *</label>
+            <select id="fitness_level" name="fitness_level" required>
+                <option value="">Select your fitness level</option>
+                <option value="Beginner">Beginner - New to exercise</option>
+                <option value="Intermediate">Intermediate - Regular exercise (6+ months)</option>
+                <option value="Advanced">Advanced - Experienced athlete (2+ years)</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="goal">Fitness Goal *</label>
+            <select id="goal" name="goal" required>
+                <option value="">Select your primary goal</option>
+                <option value="Weight Loss">Weight Loss - Burn fat and lose weight</option>
+                <option value="Muscle Gain">Muscle Gain - Build muscle and strength</option>
+                <option value="Endurance">Endurance - Improve stamina and cardio</option>
+                <option value="General Fitness">General Fitness - Overall health and wellness</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="equipment">Available Equipment *</label>
+            <input type="text" id="equipment" name="equipment" required placeholder="e.g., Dumbbells, Barbell, Bench, Pull-up Bar">
+            <p class="equipment-help">Enter equipment separated by commas. Include: Bodyweight, Dumbbells, Barbell, Bench, Pull-up Bar, Cable Machine, Squat Rack, etc.</p>
+        </div>
+        
+        <div class="form-group">
+            <label for="limitations">Medical Conditions / Limitations (Optional)</label>
+            <textarea id="limitations" name="limitations" placeholder="Any injuries, medical conditions, or exercise limitations we should know about?"></textarea>
+        </div>
+        
+        <button type="submit" class="btn">Get My Workout Plan 🎯</button>
+    </form>
+    
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="{{ url_for('view_users') }}" class="back-link">View All Users</a>
+    </div>
+</div>
+{% endblock %}

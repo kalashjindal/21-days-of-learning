@@ -1,0 +1,354 @@
+{
+  "exercises": [
+    {
+      "id": 1,
+      "name": "Barbell Bench Press",
+      "category": "Chest",
+      "difficulty": "Intermediate",
+      "equipment": ["Barbell", "Bench"],
+      "description": "Lie on bench, lower barbell to chest, press up",
+      "reps": "8-12",
+      "sets": "3-4"
+    },
+    {
+      "id": 2,
+      "name": "Push-ups",
+      "category": "Chest",
+      "difficulty": "Beginner",
+      "equipment": ["Bodyweight"],
+      "description": "Classic push-up for chest, shoulders, and triceps",
+      "reps": "10-20",
+      "sets": "3-4"
+    },
+    {
+      "id": 3,
+      "name": "Dumbbell Flyes",
+      "category": "Chest",
+      "difficulty": "Intermediate",
+      "equipment": ["Dumbbells", "Bench"],
+      "description": "Lie on bench, arc dumbbells out and together",
+      "reps": "10-15",
+      "sets": "3"
+    },
+    {
+      "id": 4,
+      "name": "Incline Dumbbell Press",
+      "category": "Chest",
+      "difficulty": "Intermediate",
+      "equipment": ["Dumbbells", "Bench"],
+      "description": "Press dumbbells on incline bench for upper chest",
+      "reps": "8-12",
+      "sets": "3-4"
+    },
+    {
+      "id": 5,
+      "name": "Pull-ups",
+      "category": "Back",
+      "difficulty": "Intermediate",
+      "equipment": ["Pull-up Bar"],
+      "description": "Hang from bar, pull body up until chin over bar",
+      "reps": "6-12",
+      "sets": "3-4"
+    },
+    {
+      "id": 6,
+      "name": "Barbell Rows",
+      "category": "Back",
+      "difficulty": "Intermediate",
+      "equipment": ["Barbell"],
+      "description": "Bent over, pull barbell to lower chest",
+      "reps": "8-12",
+      "sets": "3-4"
+    },
+    {
+      "id": 7,
+      "name": "Lat Pulldowns",
+      "category": "Back",
+      "difficulty": "Beginner",
+      "equipment": ["Cable Machine"],
+      "description": "Pull bar down to upper chest while seated",
+      "reps": "10-15",
+      "sets": "3"
+    },
+    {
+      "id": 8,
+      "name": "Deadlifts",
+      "category": "Back",
+      "difficulty": "Advanced",
+      "equipment": ["Barbell"],
+      "description": "Lift barbell from ground to standing position",
+      "reps": "5-8",
+      "sets": "3-4"
+    },
+    {
+      "id": 9,
+      "name": "Dumbbell Rows",
+      "category": "Back",
+      "difficulty": "Beginner",
+      "equipment": ["Dumbbells", "Bench"],
+      "description": "One-arm row with dumbbell, supported on bench",
+      "reps": "10-15",
+      "sets": "3"
+    },
+    {
+      "id": 10,
+      "name": "Barbell Squats",
+      "category": "Legs",
+      "difficulty": "Intermediate",
+      "equipment": ["Barbell", "Squat Rack"],
+      "description": "Squat with barbell on shoulders",
+      "reps": "8-12",
+      "sets": "3-4"
+    },
+    {
+      "id": 11,
+      "name": "Leg Press",
+      "category": "Legs",
+      "difficulty": "Beginner",
+      "equipment": ["Leg Press Machine"],
+      "description": "Push weight away with legs while seated",
+      "reps": "10-15",
+      "sets": "3-4"
+    },
+    {
+      "id": 12,
+      "name": "Lunges",
+      "category": "Legs",
+      "difficulty": "Beginner",
+      "equipment": ["Bodyweight", "Dumbbells"],
+      "description": "Step forward and lower back knee toward ground",
+      "reps": "10-15 each leg",
+      "sets": "3"
+    },
+    {
+      "id": 13,
+      "name": "Romanian Deadlifts",
+      "category": "Legs",
+      "difficulty": "Intermediate",
+      "equipment": ["Barbell", "Dumbbells"],
+      "description": "Hip hinge movement targeting hamstrings",
+      "reps": "8-12",
+      "sets": "3"
+    },
+    {
+      "id": 14,
+      "name": "Leg Curls",
+      "category": "Legs",
+      "difficulty": "Beginner",
+      "equipment": ["Leg Curl Machine"],
+      "description": "Curl legs up while lying face down",
+      "reps": "12-15",
+      "sets": "3"
+    },
+    {
+      "id": 15,
+      "name": "Calf Raises",
+      "category": "Legs",
+      "difficulty": "Beginner",
+      "equipment": ["Bodyweight", "Dumbbells"],
+      "description": "Rise up on toes, lower back down",
+      "reps": "15-20",
+      "sets": "3-4"
+    },
+    {
+      "id": 16,
+      "name": "Overhead Press",
+      "category": "Shoulders",
+      "difficulty": "Intermediate",
+      "equipment": ["Barbell", "Dumbbells"],
+      "description": "Press weight overhead from shoulder height",
+      "reps": "8-12",
+      "sets": "3-4"
+    },
+    {
+      "id": 17,
+      "name": "Lateral Raises",
+      "category": "Shoulders",
+      "difficulty": "Beginner",
+      "equipment": ["Dumbbells"],
+      "description": "Raise dumbbells out to sides to shoulder height",
+      "reps": "12-15",
+      "sets": "3"
+    },
+    {
+      "id": 18,
+      "name": "Front Raises",
+      "category": "Shoulders",
+      "difficulty": "Beginner",
+      "equipment": ["Dumbbells"],
+      "description": "Raise dumbbells forward to shoulder height",
+      "reps": "12-15",
+      "sets": "3"
+    },
+    {
+      "id": 19,
+      "name": "Face Pulls",
+      "category": "Shoulders",
+      "difficulty": "Beginner",
+      "equipment": ["Cable Machine"],
+      "description": "Pull rope attachment toward face",
+      "reps": "12-15",
+      "sets": "3"
+    },
+    {
+      "id": 20,
+      "name": "Barbell Curls",
+      "category": "Arms",
+      "difficulty": "Beginner",
+      "equipment": ["Barbell"],
+      "description": "Curl barbell up to shoulders",
+      "reps": "10-15",
+      "sets": "3"
+    },
+    {
+      "id": 21,
+      "name": "Dumbbell Curls",
+      "category": "Arms",
+      "difficulty": "Beginner",
+      "equipment": ["Dumbbells"],
+      "description": "Curl dumbbells alternating or together",
+      "reps": "10-15",
+      "sets": "3"
+    },
+    {
+      "id": 22,
+      "name": "Hammer Curls",
+      "category": "Arms",
+      "difficulty": "Beginner",
+      "equipment": ["Dumbbells"],
+      "description": "Curl with neutral grip (palms facing each other)",
+      "reps": "10-15",
+      "sets": "3"
+    },
+    {
+      "id": 23,
+      "name": "Tricep Dips",
+      "category": "Arms",
+      "difficulty": "Intermediate",
+      "equipment": ["Dip Bar", "Bench"],
+      "description": "Lower and raise body using triceps",
+      "reps": "8-12",
+      "sets": "3"
+    },
+    {
+      "id": 24,
+      "name": "Tricep Pushdowns",
+      "category": "Arms",
+      "difficulty": "Beginner",
+      "equipment": ["Cable Machine"],
+      "description": "Push cable attachment down using triceps",
+      "reps": "12-15",
+      "sets": "3"
+    },
+    {
+      "id": 25,
+      "name": "Overhead Tricep Extension",
+      "category": "Arms",
+      "difficulty": "Beginner",
+      "equipment": ["Dumbbells"],
+      "description": "Extend dumbbell overhead behind head",
+      "reps": "10-15",
+      "sets": "3"
+    },
+    {
+      "id": 26,
+      "name": "Planks",
+      "category": "Core",
+      "difficulty": "Beginner",
+      "equipment": ["Bodyweight"],
+      "description": "Hold push-up position on forearms",
+      "reps": "30-60 seconds",
+      "sets": "3"
+    },
+    {
+      "id": 27,
+      "name": "Crunches",
+      "category": "Core",
+      "difficulty": "Beginner",
+      "equipment": ["Bodyweight"],
+      "description": "Lift shoulders off ground, contract abs",
+      "reps": "15-25",
+      "sets": "3"
+    },
+    {
+      "id": 28,
+      "name": "Russian Twists",
+      "category": "Core",
+      "difficulty": "Intermediate",
+      "equipment": ["Bodyweight", "Medicine Ball"],
+      "description": "Rotate torso side to side while seated",
+      "reps": "20-30",
+      "sets": "3"
+    },
+    {
+      "id": 29,
+      "name": "Leg Raises",
+      "category": "Core",
+      "difficulty": "Intermediate",
+      "equipment": ["Bodyweight"],
+      "description": "Raise legs while lying on back",
+      "reps": "12-20",
+      "sets": "3"
+    },
+    {
+      "id": 30,
+      "name": "Mountain Climbers",
+      "category": "Core",
+      "difficulty": "Intermediate",
+      "equipment": ["Bodyweight"],
+      "description": "Alternate bringing knees to chest in plank position",
+      "reps": "20-30",
+      "sets": "3"
+    },
+    {
+      "id": 31,
+      "name": "Running",
+      "category": "Cardio",
+      "difficulty": "Beginner",
+      "equipment": ["Treadmill", "Bodyweight"],
+      "description": "Steady-state or interval running",
+      "reps": "20-30 minutes",
+      "sets": "1"
+    },
+    {
+      "id": 32,
+      "name": "Cycling",
+      "category": "Cardio",
+      "difficulty": "Beginner",
+      "equipment": ["Stationary Bike"],
+      "description": "Steady-state or interval cycling",
+      "reps": "20-30 minutes",
+      "sets": "1"
+    },
+    {
+      "id": 33,
+      "name": "Rowing Machine",
+      "category": "Cardio",
+      "difficulty": "Intermediate",
+      "equipment": ["Rowing Machine"],
+      "description": "Full-body cardio workout",
+      "reps": "15-20 minutes",
+      "sets": "1"
+    },
+    {
+      "id": 34,
+      "name": "Jump Rope",
+      "category": "Cardio",
+      "difficulty": "Beginner",
+      "equipment": ["Jump Rope"],
+      "description": "Continuous jumping rope",
+      "reps": "10-15 minutes",
+      "sets": "1"
+    },
+    {
+      "id": 35,
+      "name": "Burpees",
+      "category": "Cardio",
+      "difficulty": "Intermediate",
+      "equipment": ["Bodyweight"],
+      "description": "Full-body explosive movement",
+      "reps": "10-15",
+      "sets": "3-4"
+    }
+  ]
+}

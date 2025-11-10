@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}All Registered Users{% endblock %}
+
+{% block content %}
+<div class="container">
+    <a href="{{ url_for('index') }}" class="back-link">← Back to Home</a>
+    
+    <h1>📋 Registered Users</h1>
+    <p class="subtitle">View all users who have registered for personalized workout plans</p>
+    
+    {% if users %}
+        <div style="overflow-x: auto;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Weight (kg)</th>
+                        <th>Height (cm)</th>
+                        <th>Fitness Level</th>
+                        <th>Goal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for user in users %}
+                    <tr>
+                        <td>{{ user.timestamp }}</td>
+                        <td>{{ user.name }}</td>
+                        <td>{{ user.age }}</td>
+                        <td>{{ user.gender }}</td>
+                        <td>{{ user.weight }}</td>
+                        <td>{{ user.height }}</td>
+                        <td>{{ user.fitness_level }}</td>
+                        <td>{{ user.goal }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        
+        <div style="text-align: center; margin-top: 20px; color: #666;">
+            <p>Total Users: <strong>{{ users|length }}</strong></p>
+        </div>
+    {% else %}
+        <div style="text-align: center; padding: 40px; color: #666;">
+            <p style="font-size: 1.2em;">No users registered yet. Be the first to create your profile!</p>
+        </div>
+    {% endif %}
+    
+    <div style="text-align: center; margin-top: 30px;">
+        <a href="{{ url_for('index') }}" class="btn" style="max-width: 300px; margin: 0 auto;">Create New Profile</a>
+    </div>
+</div>
+{% endblock %}
